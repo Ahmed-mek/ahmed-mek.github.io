@@ -1,51 +1,17 @@
-# Indoor Unmanned Vehicle Localization — Multi-IMU Sensor Fusion
+# Indoor Unmanned Vehicle Localization for Drift Reduction Using Multi-IMU Sensor Fusion
 
-**Category:** Embedded Control  
-**Status:** 🟡 Ongoing (2025 – Present)  
-**Type:** Master's Thesis | Necmettin Erbakan University — Mechatronics Engineering
+**M.Sc. thesis, Necmettin Erbakan University**, 2025 - Present
 
----
+## What I did
 
-## Overview
-
-A high-performance embedded research platform designed to solve GPS-denied indoor localization for autonomous UAVs and ground vehicles. The system processes approximately **250 raw data channels** from a custom Multi-IMU sensor array in real time using an STM32H7 processor, FreeRTOS multitasking, and Kalman Filtering algorithms for accurate navigation-state estimation and drift reduction.
-
-This is the author's **Master's Thesis project**, combining hardware design, real-time embedded systems, and advanced estimation theory.
-
----
-
-## Key Contributions
-
-### High-Performance Embedded Hardware
-- Built a high-performance embedded system centered on **STM32H7** (480 MHz, Cortex-M7 + double-precision FPU) to handle the computational demands of multi-sensor real-time processing.
-- Designed a **custom Multi-IMU hardware array** with multiple accelerometers and gyroscopes distributed across the platform for redundant, diverse motion sensing.
-- Implemented **DMA-driven SPI and I2C** data acquisition pipelines to offload sensor reads from the CPU and sustain ~250 concurrent data channels at the required sampling rates.
-
-### RTOS & Firmware Architecture
-- Implemented **FreeRTOS** for deterministic multitasking: sensor acquisition, Kalman filter update, Ethernet telemetry, and system health monitoring running as isolated real-time tasks.
-- Applied **FreeRTOS-MPU** for hardware-enforced memory protection, isolating critical control tasks from non-critical software components for research-grade reliability.
-- Used **FreeRTOS+TCP** for robust real-time Ethernet communication, streaming processed navigation data to a host workstation for analysis and visualization.
-
-### Sensor Fusion & Navigation Algorithms
-- Developed **Kalman Filtering** and sensor-fusion algorithms to combine data from multiple IMU units, estimate position, velocity, and orientation states, and suppress sensor drift.
-- Applied redundancy-based fusion logic to cross-validate IMU readings and detect faulty sensor data in real time.
-- Targeted application environments: GPS-denied UAV navigation, indoor robotics localization, and autonomous vehicle state estimation.
+- Designed a multi-sensor acquisition platform on an STM32H723ZG with 24 ICM-42670-P IMUs on six SPI buses and 8 MMC5633NJL magnetometers on I2C.
+- Designed the platform board in KiCad with MCU, Ethernet, CAN, SD card and USB sections.
+- Wrote DMA-driven acquisition that reads all 24 IMUs in 130 µs (median), inside the 625 µs period of the 1600 Hz logging mode, with zero overruns.
+- Streamed CRC16-protected telemetry at 100 Hz over Ethernet with FreeRTOS and FreeRTOS-Plus-TCP; a 6.37-hour run delivered 2.29 million frames with 0 CRC errors and 0 sequence gaps.
+- Developed a 20-state error-state Kalman filter that cut drift by more than 99% versus the previous filter in simulation; mean runtime 7.32 ms on a Raspberry Pi 3 (10 ms budget).
+- Integrated a dual-anchor UWB PDoA reference system through an RP2040 UART bridge and measured clock drift between the STM32, Raspberry Pi Pico W and Raspberry Pi hosts.
+- Traced SPI glitch spikes on the IMU buses to GPIO slew-rate and bus-clock settings and removed them.
 
 ---
 
-## Technology Stack
-
-| Domain | Technologies |
-|---|---|
-| **MCU** | STM32H7 (480 MHz, Cortex-M7) |
-| **RTOS** | FreeRTOS, FreeRTOS-MPU, FreeRTOS+TCP |
-| **Interfaces** | SPI, I2C, Ethernet, DMA |
-| **Algorithms** | Kalman Filter, Sensor Fusion, Drift Estimation |
-| **Sensors** | Multi-IMU Array (Accelerometer + Gyroscope) |
-| **PCB / Tools** | KiCad, Embedded Linux, Python (analysis) |
-
----
-
-## Outcome
-
-A functioning research platform capable of real-time multi-IMU data acquisition and Kalman-filtered navigation state estimation, directly contributing to the Master's thesis on **indoor localization for autonomous vehicles** in GPS-denied environments.
+*Photos and videos: see the media folder linked on the Portfolio page.*

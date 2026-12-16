@@ -2417,3 +2417,11 @@ textarea.form-input::-webkit-resizer { display: none; }
 .footer-legal > * {
   display: inline;
 }
+
+/* Title case suits English headings only; Turkish, Spanish and Arabic use sentence case. */
+html:not([lang="en"]) .h2,
+html:not([lang="en"]) .h3,
+html:not([lang="en"]) .h4,
+html:not([lang="en"]) .h5,
+html:not([lang="en"]) .project-title,
+html:not([lang="en"]) .select-item button { text-transform: none; }

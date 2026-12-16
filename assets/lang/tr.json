@@ -7,7 +7,7 @@
   },
 
   "sidebar": {
-    "title": "Ar-Ge Güç ve Gömülü Elektronik Mühendisi",
+    "title": "Gömülü Sistemler ve Güç Elektroniği Ar-Ge Mühendisi",
     "show_contacts": "İletişimi Göster",
     "hide_contacts": "İletişimi Gizle",
     "email_label": "E-posta",
@@ -28,56 +28,43 @@
 
   "about": {
     "title": "Hakkımda",
-    "bio_p1": "İHA ve robotik uygulamaları için gömülü güç sistemleri, motor sürücü mimarileri ve gelişmiş PCB'ler sunan 4 yıllık deneyime sahip Ar-Ge mühendisi. BLDC/ESC geliştirme, batarya ve BMS tasarımı, 200W kablosuz güç aktarımı, FreeRTOS üzerinde STM32 firmware ve yüksek yoğunluklu KiCad PCB tasarımında kanıtlanmış performans — konseptten donanım doğrulamaya kadar, akademik ve teknik literatürü yorumlama ve araştırma kavramlarını işlevsel mühendislik prototiplere dönüştürme yeteneği.",
-    "bio_p2": "Devlet destekli Ar-Ge (TÜBİTAK), akademik araştırma, elektrikli araç güç sistemleri ve endüstriyel gömülü platformlarda uygulamalı deneyim. Motor sürücü tasarımı, güç dönüşüm uzmanlığı, gerçek zamanlı firmware geliştirme ve zorlu Ar-Ge ortamlarında titiz prototipten sisteme teslimat kombinasyonu.",
-
+    "bio_p1": "İHA ve robotik için Ar-Ge donanımı geliştiren gömülü sistemler ve güç elektroniği mühendisi: FreeRTOS üzerinde STM32 yazılımı, BLDC motor sürücüleri, batarya yönetimi, rezonanslı kablosuz güç aktarımı ve KiCad ile PCB tasarımı. Yüksek lisans tezi platformu: STM32H723 üzerinde 24 IMU, kayıpsız 100 Hz Ethernet telemetrisi ve iç mekânda sürüklenmeyi azaltan hata durumlu Kalman filtresi. 2024 ve 2025 TEKNOFEST elektrikli araç finalisti; takımın 4,5 kW, 72 V BLDC motor sürücüsünü tasarladım.",
+    "bio_p2": "GitHub'da açık kaynak araçlar da yayımlıyorum; aralarında Python ile yazılmış iki KiCad eklentisi (KiGit ve KiSidian) ile dizüstü klavye aydınlatması için bir Linux çekirdek modülü ve GNOME Shell eklentisi var.",
     "service_title": "Neler Yapıyorum",
-
-    "service_1_title": "Gömülü Firmware & RTOS",
-    "service_1_text": "FreeRTOS, FreeRTOS-MPU ve FreeRTOS+TCP ile STM32H7/F7 üzerinde C/C++ dilinde deterministik gerçek zamanlı firmware geliştirme — DMA, SPI, I2C, CAN, Ethernet, Modbus ve SMBus kapsayan.",
-
-    "service_2_title": "Gelişmiş PCB Tasarımı",
-    "service_2_text": "KiCad ve Altium Designer ile yüksek yoğunluklu şematik ve layout — motor sürücüler, güç yönetimi, galvanik izolasyon ve EMC gereksinimlerini üretime hazır kartlara entegre eden.",
-
-    "service_3_title": "Güç Elektroniği & WPT",
-    "service_3_text": "SMPS, BMS, kapı sürücüleri ve rezonans tabanlı kablosuz güç aktarım sistemleri (200W WPT) tasarımı. Batarya şarjı, BLDC motor sürücüleri ve EV güç dönüşümünde uzmanlık.",
-
-    "service_4_title": "Motor Kontrolü & Sensör Füzyonu",
-    "service_4_text": "FOC, Uzay Vektör PWM, Altı Adımlı Komütasyon ve PID döngüleri uygulaması. GPS'siz İHA ve robotik lokalizasyonu için Kalman Filtreleme ve Çoklu-IMU sensör füzyonu.",
-
+    "service_1_title": "Gömülü yazılım ve RTOS",
+    "service_1_text": "FreeRTOS üzerinde STM32 için C yazılımı: DMA tabanlı veri toplama, SPI ve I2C sensör hatları ve FreeRTOS-Plus-TCP ile Ethernet telemetrisi.",
+    "service_2_title": "PCB tasarımı ve devreye alma",
+    "service_2_text": "Yoğun sensör kartlarından galvanik yalıtımlı yüksek akımlı kartlara kadar KiCad ile şematik ve yerleşim; ardından laboratuvarda devreye alma ve hata ayıklama.",
+    "service_3_title": "Güç elektroniği",
+    "service_3_text": "Elektrikli araç, İHA ve ekran projeleri için BLDC motor sürücüleri, test güç kaynakları, batarya yönetimi ve rezonanslı kablosuz güç aktarımı.",
+    "service_4_title": "Motor kontrolü ve sensör füzyonu",
+    "service_4_text": "FOC ve PID motor kontrolü, bulanık mantıkla güç regülasyonu ve iç mekân konumlandırması için UWB referans ölçümleriyle hata durumlu Kalman filtrelemesi.",
     "certifications_title": "Sertifikalar & Başarılar",
-
-    "cert_1_title": "Teknofest Finalisti — EV Yarışı 2025",
-    "cert_1_text": "Teknofest 2025 Uluslararası Verimlilik Yarışması Elektrikli Araç finalisti. EV yarışma platformu için 4.5kW / 72V BLDC motor sürücü tasarımı ve BMS & SMPS geliştirmeye katkı.",
-
-    "cert_2_title": "Teknofest Finalisti — EV Yarışı 2024",
-    "cert_2_text": "Teknofest 2024 Uluslararası Verimlilik Yarışması Elektrikli Araç finalisti. Motor sürücü tasarımı, 3kW güç kaynağı (220V→72V) ve SMPS topolojileriyle yerel şarj ünitesine katkı.",
-
-    "cert_3_title": "Onur Belgesi ile Mezuniyet",
-    "cert_3_text": "Necmettin Erbakan Üniversitesi'nden 3.06/4.00 GPA ile Onur Belgesi ile mezun — Mekatronik Mühendisliği, 2024.",
-
-    "cert_4_title": "RTOS Ustalığı: FreeRTOS & STM32 — Udemy",
-    "cert_4_text": "Udemy'de \"RTOS Ustalığı: FreeRTOS ve STM32Fx ile Uygulamalı Hata Ayıklama\" kursunu tamamladı (2023). STM32H7 FreeRTOS-MPU çoklu görev ve gerçek zamanlı güvenlik firmware'ine doğrudan uygulandı.",
-
-    "cert_5_title": "Gömülü C Programlama — Udemy",
-    "cert_5_text": "Udemy'de \"Mikrodenetleyici Gömülü C Programlama: Mutlak Başlangıç\" kursunu tamamladı (2023), STM32 çevresel ve register düzeyinde programlama için sağlam bare-metal C temelleri oluşturdu.",
-
-    "cert_6_title": "1. Yer — Elektronik Yarışması",
-    "cert_6_text": "Bir ortaokul elektronik yarışmasında rastgele bir şematik devreyi en kısa sürede doğru bir şekilde monte ederek birinci oldu — donanım sezgisinin en erken tanınması.",
-
-    "tech_stack_title": "Araçlar & Teknoloji Yığını"
+    "tech_stack_title": "Araçlar & Teknoloji Yığını",
+    "cert_1_title": "TEKNOFEST elektrikli araç finalisti, 2024 ve 2025",
+    "cert_1_text": "Uluslararası Efficiency Challenge Elektrikli Araç Yarışları, Elektromobil kategorisinde 2024 ve 2025'te takımla finalist. Takımın 4,5 kW, 72 V BLDC motor sürücüsünü ve 3 kW'lık bir test güç kaynağını tasarladım.",
+    "cert_2_title": "Onur Belgesi ile mezuniyet",
+    "cert_2_text": "Mekatronik Mühendisliği lisans, Necmettin Erbakan Üniversitesi, 2024, ortalama 3,06/4,00.",
+    "cert_3_title": "Mastering RTOS: FreeRTOS ve STM32 (Udemy)",
+    "cert_3_text": "\"Mastering RTOS: Hands on FreeRTOS and STM32Fx with Debugging\" kursunu tamamladım (FastBit), 2026, 14 saat.",
+    "cert_4_title": "Gömülü C programlama (Udemy)",
+    "cert_4_text": "\"Microcontroller Embedded C Programming: Absolute Beginners\" kursunu tamamladım (FastBit), 2024, 16,5 saat.",
+    "cert_5_title": "Linux (Ubuntu) eğitimi, KOMEK",
+    "cert_5_text": "60 saatlik Linux (Ubuntu) kursu, KOMEK Uzaktan Eğitim, 2022.",
+    "cert_6_title": "Arduino programlama kursu",
+    "cert_6_text": "56 saatlik Arduino programlama kursu, Karatay Halk Eğitimi Merkezi (MEB), 2021."
   },
 
   "certificates": {
     "title": "Sertifikalar",
     "intro": "Profesyonel sertifikalarımı inceleyin ve orijinal PDF dosyalarını indirin.",
-    "cert_1": "TEKNOFEST EV Finalist",
-    "cert_2": "TEKNOFEST EV Finalist",
-    "cert_3": "Graduation Honors Certificate",
-    "cert_4": "Arduino Programming Certificate",
-    "cert_5": "Microcontroller Embedded C Programming",
     "view": "PDF'yi Görüntüle",
-    "download": "İndir"
+    "download": "İndir",
+    "cert_1": "TEKNOFEST Uluslararası Elektrikli Araç Finalisti",
+    "cert_2": "TEKNOFEST Uluslararası Elektrikli Araç Finalisti",
+    "cert_3": "Mastering RTOS: FreeRTOS ve STM32",
+    "cert_4": "Mikrodenetleyici Gömülü C Programlama",
+    "cert_5": "Linux (Ubuntu) Eğitimi, KOMEK"
   },
 
   "resume": {
@@ -85,47 +72,43 @@
     "education_title": "Eğitim",
     "experience_title": "Deneyim",
     "skills_title": "Yeteneklerim",
-
-    "edu_1_title": "Mekatronik Mühendisliği Yüksek Lisans",
+    "edu_1_title": "Mekatronik Mühendisliği Yüksek Lisans (tezli)",
     "edu_1_year": "2024 - Devam ediyor",
-    "edu_1_place": "Necmettin Erbakan Üniversitesi",
-
+    "edu_1_place": "Necmettin Erbakan Üniversitesi, Konya, Türkiye",
     "edu_2_title": "Mekatronik Mühendisliği Lisans",
     "edu_2_year": "2020 - 2024",
-    "edu_2_place": "Necmettin Erbakan Üniversitesi",
-
-    "edu_3_title": "Türkçe Dil Kursu (C1)",
+    "edu_2_place": "Necmettin Erbakan Üniversitesi, Konya, Türkiye",
+    "edu_3_title": "Türkçe hazırlık",
     "edu_3_year": "2019 - 2020",
-    "edu_3_place": "TÖMER",
-
-    "edu_4_title": "Lise, Fen Bilimleri",
+    "edu_3_place": "Necmettin Erbakan Üniversitesi",
+    "edu_4_title": "Lise, fen bilimleri",
     "edu_4_year": "2016 - 2019",
-    "edu_4_place": "AL KINDY, Kuveyt",
-
+    "edu_4_place": "Al-Kindy Lisesi, Kuveyt",
     "exp_1_title": "İHA Kablosuz Şarj İstasyonu",
-    "exp_1_year": "2026 — Devam ediyor",
+    "exp_1_year": "2026 - Devam ediyor",
     "exp_1_company": "Zenopix Teknoloji, Konya, Türkiye",
-    "exp_1_text": "Otonom drone şarjı için zemin Tx ve drone üstü Rx WPT güç elektroniği mimarisi. Güvenli şarj profilleri, gerçek zamanlı SMBus telemetrisi ve gömülü hata yönetimi ile özel BMS geliştirme.",
-
-    "exp_2_title": "Endüstriyel BLDC Motor Sürücü",
-    "exp_2_year": "2026 — Devam ediyor",
+    "exp_1_text": "Otonom İHA şarjı için yer vericisi (Tx) ve araç üstü alıcı (Rx) güç elektroniğini tasarlıyorum. İHA batarya paketleri için BMS geliştiriyorum: şarj profilleri, batarya durumu izleme ve SMBus üzerinden hata yönetimi.",
+    "exp_2_title": "Endüstriyel BLDC Motor Sürücüsü",
+    "exp_2_year": "2026 - Devam ediyor",
     "exp_2_company": "Zenopix Teknoloji, Konya, Türkiye",
-    "exp_2_text": "Yüksek güvenilirlikli BLDC motor sürücü mimarisi tanımlama: FOC & Altı Adımlı kontrol, yüksek akım PCB layout, kapı sürücü seçimi, koruma mantığı, termal dayanıklılık ve firmware arayüz tasarımı.",
-
-    "exp_3_title": "Hologram Fan Sistemi — TÜBİTAK Ar-Ge",
-    "exp_3_year": "2024 — 2026",
+    "exp_2_text": "Endüstriyel bir BLDC motor sürücüsünün mimarisini tanımlıyorum: güç katı, gate sürücü seçimi, koruma mantığı, termal tasarım ve yazılım arayüzleri. FOC ve altı adımlı (six-step) kontrol modlarını, yüksek akımlı PCB yerleşimini ve donanım doğrulama planını hazırlıyorum.",
+    "exp_3_title": "Hologram Fan (POV ekran)",
+    "exp_3_year": "2024 - 2026",
     "exp_3_company": "Zenopix Teknoloji, Konya, Türkiye",
-    "exp_3_text": "POV ekranı için 0.5m yüksek yoğunluklu LED PCB mühendisliği. Galvanik izolasyonlu yüksek akım KiCad PCB tasarımı. STM32/FreeRTOS üzerinde FOC, SVPWM, Altı Adım & PID uygulaması. Bulanık Mantık Kontrolü ile 200W WPT başarısı.",
-
-    "exp_4_title": "Aşınma Test Cihazı — Uçtan Uca Kontrol Sistemi",
-    "exp_4_year": "2021 — 2023",
-    "exp_4_company": "Zenopix Teknoloji, Konya, Türkiye",
-    "exp_4_text": "Tam sinyal işleme hattı (SPI/I2C), PID'li özel DC motor sürücü ve UART üzerinden gerçek zamanlı makine kontrolü ve veri kaydı için C# GUI geliştirme.",
-
-    "exp_5_title": "Gömülü Arayüz & UI Simülasyonu",
-    "exp_5_year": "2021 — 2022",
+    "exp_3_text": "Kalıcı görüntü (POV) ekranı için LED ve sürücü entegre seçimi dahil 0,5 m yüksek yoğunluklu LED PCB'si tasarladım. Görüntü senkronizasyonu için dönüşü kararlı tutan FOC ve PID hız kontrolünü BLDC motor üzerinde uyguladım. Görev zamanlama, güvenlik izleme, hata tespiti ve kurtarma için FreeRTOS üzerinde STM32 yazılımı geliştirdim. Dönen düzeneği beslemek için rezonanslı kablosuz güç aktarımı Tx/Rx devrelerini tasarladım. Aktarılan gücü değişen çalışma koşullarında düzenlemek için bulanık mantık kontrolü uyguladım.",
+    "exp_4_title": "TEKNOFEST Uluslararası Efficiency Challenge Elektrikli Araç Yarışları, Elektromobil kategorisi",
+    "exp_4_year": "2024 - 2025",
+    "exp_4_company": "TEKNOFEST yarışma takımı",
+    "exp_4_text": "Takım 2024 ve 2025'te finale kaldı. 4,5 kW, 72 V BLDC çekiş motorunun motor sürücüsünü tasarladım. Endüktif yük muayene testi için 3 kW'lık bir güç kaynağı (220 V'tan 72 V'a AC trafo) tasarladım. BMS çalışmasına (CAN haberleşmesi) ve SMPS tabanlı şarj ünitesine destek verdim.",
+    "exp_5_title": "Web ve aydınlatma simülasyonu",
+    "exp_5_year": "2021 - 2022",
     "exp_5_company": "Zenopix Teknoloji, Konya, Türkiye",
-    "exp_5_text": "Ürün görselleştirmesi için JavaScript/CSS aydınlatma simülasyonu geliştirme. SEO optimizasyonu ile dört yerelleştirilmiş çok dilli kurumsal web sitesi yayınlama."
+    "exp_5_text": "Müşterilere ürün görselleştirmesi için JavaScript/CSS ile bir aydınlatma simülasyonu geliştirdim. SEO çalışmaları dahil, WordPress üzerinde dört çok dilli kurumsal web sitesi yayına aldım.",
+    "skill_1_title": "Gömülü yazılım",
+    "skill_2_title": "Arayüzler",
+    "skill_3_title": "Güç elektroniği ve kontrol",
+    "skill_4_title": "Donanım tasarımı",
+    "skill_5_title": "Yazılım ve araçlar"
   },
 
   "portfolio": {
@@ -137,41 +120,29 @@
     "filter_embedded": "Gömülü Kontrol",
     "filter_software": "PC Yazılımı",
     "select_category": "Kategori seçin",
-
     "proj_1_title": "İHA Kablosuz Şarj İstasyonu",
     "proj_1_category": "Donanım & PCB",
-
-    "proj_2_title": "Endüstriyel BLDC Motor Sürücü",
+    "proj_2_title": "Endüstriyel BLDC Motor Sürücüsü",
     "proj_2_category": "Gömülü Kontrol",
-
-    "proj_3_title": "Hologram Fan — TÜBİTAK Ar-Ge",
+    "proj_3_title": "Hologram Fan (POV ekran)",
     "proj_3_category": "Gömülü Kontrol",
-
-    "proj_4_title": "Çoklu-IMU Sensör Füzyonu (Yüksek Lisans Tezi)",
+    "proj_4_title": "Çoklu IMU Sensör Füzyonu (Yüksek Lisans Tezi)",
     "proj_4_category": "Gömülü Kontrol",
-
-    "proj_5_title": "Uçuş Kontrolcü PCB — ArduPilot/PX4",
+    "proj_5_title": "Uçuş Kontrol Kartı (ArduPilot/PX4 incelemesi)",
     "proj_5_category": "Donanım & PCB",
-
-    "proj_6_title": "Elektrikli Araç Motor Sürücü (4.5kW/72V)",
+    "proj_6_title": "Elektrikli Araç Motor Sürücüsü (4,5 kW, 72 V)",
     "proj_6_category": "Donanım & PCB",
-
-    "proj_7_title": "Lazer Vibrometre PCB",
+    "proj_7_title": "Lazer Vibrometre PCB'si",
     "proj_7_category": "Donanım & PCB",
-
-    "proj_8_title": "Sıcaklık Kontrolü — Medikal Fırın",
+    "proj_8_title": "Sıcaklık Kontrolü, Medikal Fırın",
     "proj_8_category": "Donanım & PCB",
-
-    "proj_9_title": "Aşınma Testi Kontrol Sistemi",
+    "proj_9_title": "Aşınma Test Makinesi Kontrol Sistemi",
     "proj_9_category": "Gömülü Kontrol",
-
-    "proj_10_title": "Hyperloop Veri Aktarımı (STM32F7)",
+    "proj_10_title": "Hyperloop Veri Bağlantısı (STM32F7)",
     "proj_10_category": "Gömülü Kontrol",
-
-    "proj_11_title": "POSYAK Yardımcı Giyilebilir Cihaz",
+    "proj_11_title": "POSYAK Giyilebilir Yardımcı Cihaz",
     "proj_11_category": "Gömülü Kontrol",
-
-    "proj_12_title": "Web & Aydınlatma Simülasyonu",
+    "proj_12_title": "Web ve Aydınlatma Simülasyonu",
     "proj_12_category": "PC Yazılımı"
   },
 

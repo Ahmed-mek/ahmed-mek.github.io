@@ -1,13 +1,5 @@
 # Certificate PDFs
 
-All PDF files in this directory use descriptive English filenames.
+Only the certificates listed under `certificates_page` in the CV repository's `data/site.yaml` are published here. `../js/certificates-data.js` and the certificate cards in `index.html` are generated from that list by `scripts/career.py site`; do not edit them by hand.
 
-The cards displayed on the website are configured in `../js/certificates-data.js`.
-Edit these fields there:
-
-- `title`: certificate name shown on the card
-- `year`: year shown beside the title
-- `description`: short text shown below the title
-- `file`: exact PDF filename in this directory
-
-To add another certificate, upload its PDF with an English filename and add another object to `../js/certificates-data.js`.
+Documents that show an ID number, birth date, parents' names or grades are not published. To add a certificate, add the PDF here, list it in `data/site.yaml` with its evidence id, and run the sync.

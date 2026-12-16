@@ -68,7 +68,7 @@ select.addEventListener("click", function () { elementToggleFunc(this); });
 for (let i = 0; i < selectItems.length; i++) {
   selectItems[i].addEventListener("click", function () {
 
-    let selectedValue = this.innerText.toLowerCase();
+    let selectedValue = this.dataset.filterValue || this.innerText.toLowerCase();
     selectValue.innerText = this.innerText;
     elementToggleFunc(select);
     filterFunc(selectedValue);
@@ -103,7 +103,7 @@ for (let i = 0; i < filterBtn.length; i++) {
 
   filterBtn[i].addEventListener("click", function () {
 
-    let selectedValue = this.innerText.toLowerCase();
+    let selectedValue = this.dataset.filterValue || this.innerText.toLowerCase();
     selectValue.innerText = this.innerText;
     filterFunc(selectedValue);
 
@@ -479,7 +479,7 @@ projectDetailsBackBtn?.addEventListener("click", function () {
     if (pages[j].dataset.page === "portfolio") {
       pages[j].classList.add("active");
       for (let k = 0; k < navigationLinks.length; k++) {
-        if (navigationLinks[k].innerHTML.toLowerCase() === "portfolio") {
+        if (navigationLinks[k].dataset.navLink === "portfolio") {
           navigationLinks[k].classList.add("active");
         }
       }

@@ -85,16 +85,16 @@
   }
 
   const CV_LINKS = {
-    "ar": "https://drive.google.com/file/d/1av0gAfe-1EQYrwxq33qJ4EaZNue17lQr/preview",
-    "en": "https://drive.google.com/file/d/1tgyqqJ4uJ2yJrJKtSyGmEBu7HU7qTTtD/preview",
-    "es": "https://drive.google.com/file/d/1cmlg39jZJNbMgVPxZtX2TC5PI7gKELA6/preview",
-    "tr": "https://drive.google.com/file/d/1UmaH2o5Mn33cU4F99bPvD9ayMPbPPSuy/preview"
+    "ar": "./assets/cv/Ahmed-Ahmed-CV-master-ar.pdf",
+    "en": "./assets/cv/Ahmed-Ahmed-CV-master-en.pdf",
+    "es": "./assets/cv/Ahmed-Ahmed-CV-master-es.pdf",
+    "tr": "./assets/cv/Ahmed-Ahmed-CV-master-tr.pdf"
   };
 
   function updateCVPreview(langCode) {
     const cvIframe = document.getElementById("cv-iframe");
     if (cvIframe && CV_LINKS[langCode]) {
-      if (cvIframe.src !== CV_LINKS[langCode]) {
+      if (!cvIframe.src.endsWith(CV_LINKS[langCode].replace("./", "/"))) {
         cvIframe.src = CV_LINKS[langCode];
       }
     }

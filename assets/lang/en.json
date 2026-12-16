@@ -7,7 +7,7 @@
   },
 
   "sidebar": {
-    "title": "R&D Power & Embedded Electronics Engineer",
+    "title": "Embedded Systems and Power Electronics R&D Engineer",
     "show_contacts": "Show Contacts",
     "hide_contacts": "Hide Contacts",
     "email_label": "Email",
@@ -28,56 +28,43 @@
 
   "about": {
     "title": "About me",
-    "bio_p1": "R&D engineer with 4 years delivering embedded power systems, motor-driver architectures, and advanced PCBs for UAV and robotics applications. Proven track record across BLDC/ESC development, battery and BMS design, 200W wireless power transfer, STM32 firmware on FreeRTOS, and high-density KiCad PCB layout — from concept through hardware validation, with the ability to interpret academic and technical literature and translate research concepts into functional engineering prototypes.",
-    "bio_p2": "Hands-on experience in government-funded R&D (TUBITAK), academic research, electric-vehicle power systems, and industrial embedded platforms. Strong fit for Revotronics Labs combining motor-driver design, power-conversion expertise, real-time firmware development, and rigorous prototype-to-system delivery in demanding R&D environments.",
-
+    "bio_p1": "Embedded and power electronics engineer building R&D hardware for UAV and robotics: STM32 firmware on FreeRTOS, BLDC motor drivers, battery management, resonant wireless power transfer and KiCad PCB design. M.Sc. thesis platform: 24 IMUs on an STM32H723 with lossless 100 Hz Ethernet telemetry and an error-state Kalman filter for indoor drift reduction. TEKNOFEST EV finalist in 2024 and 2025; designed the team's 4.5 kW, 72 V BLDC motor driver.",
+    "bio_p2": "I also publish open-source tools on GitHub, including two KiCad plugins written in Python (KiGit and KiSidian) and a Linux kernel module with a GNOME Shell extension for laptop keyboard lighting.",
     "service_title": "What I'm doing",
-
-    "service_1_title": "Embedded Firmware & RTOS",
-    "service_1_text": "Building deterministic real-time firmware in C/C++ on STM32H7/F7 with FreeRTOS, FreeRTOS-MPU, and FreeRTOS+TCP — covering DMA, SPI, I2C, CAN, Ethernet, Modbus, and SMBus.",
-
-    "service_2_title": "Advanced PCB Design",
-    "service_2_text": "High-density schematic & layout with KiCad and Altium Designer — integrating motor drivers, power management, galvanic isolation, and EMC considerations into production-ready boards.",
-
-    "service_3_title": "Power Electronics & WPT",
-    "service_3_text": "Designing SMPS, BMS, gate drivers, and resonance-based wireless power transfer systems (200W WPT). Expertise in battery charging, BLDC motor drivers, and EV power conversion.",
-
-    "service_4_title": "Motor Control & Sensor Fusion",
-    "service_4_text": "Implementing FOC, Space Vector PWM, Six-Step Commutation, and PID loops. Kalman Filtering and Multi-IMU sensor fusion for GPS-denied UAV & robotics localization.",
-
+    "service_1_title": "Embedded firmware & RTOS",
+    "service_1_text": "C firmware for STM32 on FreeRTOS: DMA-driven acquisition, SPI and I2C sensor buses, and Ethernet telemetry with FreeRTOS-Plus-TCP.",
+    "service_2_title": "PCB design & bring-up",
+    "service_2_text": "Schematic and layout in KiCad, from dense sensor boards to high-current boards with galvanic isolation, followed by bench bring-up and debugging.",
+    "service_3_title": "Power electronics",
+    "service_3_text": "BLDC motor drivers, test power supplies, battery management and resonant wireless power transfer for EV, UAV and display projects.",
+    "service_4_title": "Motor control & sensor fusion",
+    "service_4_text": "FOC and PID motor control, fuzzy-logic power regulation, and error-state Kalman filtering with UWB reference measurements for indoor localization.",
     "certifications_title": "Certifications & Achievements",
-
-    "cert_1_title": "Teknofest Finalist — EV Race 2025",
-    "cert_1_text": "International Efficiency Challenge Electric Vehicle finalist at Teknofest 2025. Designed the 4.5kW / 72V BLDC motor driver and contributed to BMS & SMPS development for the EV competition platform.",
-
-    "cert_2_title": "Teknofest Finalist — EV Race 2024",
-    "cert_2_text": "International Efficiency Challenge Electric Vehicle finalist at Teknofest 2024. Contributed motor driver design, 3kW power supply (220V→72V), and local charging unit with SMPS topologies.",
-
-    "cert_3_title": "Graduation with Honours (Onur Belgesi)",
-    "cert_3_text": "Graduated with Honours (Onur Belgesi) from Necmettin Erbakan University with a GPA of 3.06/4.00 — Mechatronics Engineering, 2024.",
-
-    "cert_4_title": "Mastering RTOS: FreeRTOS & STM32 — Udemy",
-    "cert_4_text": "Completed \"Mastering RTOS: Hands-on FreeRTOS and STM32Fx with Debugging\" on Udemy (2023). Applied directly to STM32H7 FreeRTOS-MPU multitasking and real-time safety firmware.",
-
-    "cert_5_title": "Embedded C Programming — Udemy",
-    "cert_5_text": "Completed \"Microcontroller Embedded C Programming: Absolute Beginners\" on Udemy (2023), establishing rigorous bare-metal C fundamentals for STM32 peripheral and register-level programming.",
-
-    "cert_6_title": "1st Place — Electronics Competition",
-    "cert_6_text": "Achieved first place in a middle-school electronics competition by accurately assembling a random schematic circuit in the shortest time — the earliest recognition of hardware intuition.",
-
-    "tech_stack_title": "Tools & Tech Stack"
+    "tech_stack_title": "Tools & Tech Stack",
+    "cert_1_title": "TEKNOFEST EV finalist, 2024 and 2025",
+    "cert_1_text": "Team finalist in the International Efficiency Challenge EV Races, Electromobile category, in 2024 and 2025. I designed the team's 4.5 kW, 72 V BLDC motor driver and a 3 kW test power supply.",
+    "cert_2_title": "Graduation with honours (Onur Belgesi)",
+    "cert_2_text": "B.Sc. in Mechatronics Engineering, Necmettin Erbakan University, 2024, GPA 3.06/4.00.",
+    "cert_3_title": "Mastering RTOS: FreeRTOS and STM32 (Udemy)",
+    "cert_3_text": "Completed \"Mastering RTOS: Hands on FreeRTOS and STM32Fx with Debugging\" (FastBit), 2026, 14 hours.",
+    "cert_4_title": "Embedded C programming (Udemy)",
+    "cert_4_text": "Completed \"Microcontroller Embedded C Programming: Absolute Beginners\" (FastBit), 2024, 16.5 hours.",
+    "cert_5_title": "Linux (Ubuntu) training, KOMEK",
+    "cert_5_text": "60-hour Linux (Ubuntu) course, KOMEK distance education, 2022.",
+    "cert_6_title": "Arduino programming course",
+    "cert_6_text": "56-hour Arduino programming course, Karatay Public Education Center (MEB), 2021."
   },
 
   "certificates": {
     "title": "Certificates",
     "intro": "Browse my professional certificates and download the original PDF files.",
-    "cert_1": "TEKNOFEST EV Finalist",
-    "cert_2": "TEKNOFEST EV Finalist",
-    "cert_3": "Graduation Honors Certificate",
-    "cert_4": "Arduino Programming Certificate",
-    "cert_5": "Microcontroller Embedded C Programming",
     "view": "View PDF",
-    "download": "Download"
+    "download": "Download",
+    "cert_1": "TEKNOFEST International EV Finalist",
+    "cert_2": "TEKNOFEST International EV Finalist",
+    "cert_3": "Mastering RTOS: FreeRTOS and STM32",
+    "cert_4": "Microcontroller Embedded C Programming",
+    "cert_5": "Linux (Ubuntu) Training, KOMEK"
   },
 
   "resume": {
@@ -85,47 +72,43 @@
     "education_title": "Education",
     "experience_title": "Experience",
     "skills_title": "My skills",
-
-    "edu_1_title": "M.S. in Mechatronics Engineering",
+    "edu_1_title": "M.Sc. in Mechatronics Engineering (thesis)",
     "edu_1_year": "2024 - Present",
-    "edu_1_place": "Necmettin Erbakan University",
-
-    "edu_2_title": "B.S. in Mechatronics Engineering",
+    "edu_1_place": "Necmettin Erbakan University, Konya, Türkiye",
+    "edu_2_title": "B.Sc. in Mechatronics Engineering",
     "edu_2_year": "2020 - 2024",
-    "edu_2_place": "Necmettin Erbakan University",
-
-    "edu_3_title": "Turkish Language Course (C1)",
+    "edu_2_place": "Necmettin Erbakan University, Konya, Türkiye",
+    "edu_3_title": "Turkish preparatory year",
     "edu_3_year": "2019 - 2020",
-    "edu_3_place": "TÖMER",
-
-    "edu_4_title": "High School, Natural Sciences",
+    "edu_3_place": "Necmettin Erbakan University",
+    "edu_4_title": "High school, natural sciences",
     "edu_4_year": "2016 - 2019",
-    "edu_4_place": "AL KINDY, Kuwait",
-
+    "edu_4_place": "Al-Kindy High School, Kuwait",
     "exp_1_title": "UAV Wireless Charging Station",
-    "exp_1_year": "2026 — Present",
-    "exp_1_company": "Zenopix Technology, Konya, Turkey",
-    "exp_1_text": "Architected UAV ground Tx & onboard Rx WPT power electronics for autonomous drone charging. Developed custom BMS with safe charging profiles, real-time SMBus telemetry, and embedded fault handling.",
-
+    "exp_1_year": "2026 - Present",
+    "exp_1_company": "Zenopix Technology, Konya, Türkiye",
+    "exp_1_text": "Designing the ground transmitter (Tx) and onboard receiver (Rx) power electronics for autonomous UAV charging. Developing a BMS for UAV battery packs: charging profiles, battery status monitoring and fault handling over SMBus.",
     "exp_2_title": "Industrial BLDC Motor Driver",
-    "exp_2_year": "2026 — Present",
-    "exp_2_company": "Zenopix Technology, Konya, Turkey",
-    "exp_2_text": "Defined architecture for a high-reliability BLDC motor driver: FOC & Six-Step control, high-current PCB layout, gate driver selection, protection logic, thermal robustness, and firmware interface design.",
-
-    "exp_3_title": "Hologram Fan System — TUBITAK R&D",
-    "exp_3_year": "2024 — 2026",
-    "exp_3_company": "Zenopix Technology, Konya, Turkey",
-    "exp_3_text": "Engineered 0.5m high-density LED PCB for a POV display. Designed high-current KiCad PCBs with galvanic isolation. Implemented FOC, SVPWM, Six-Step & PID on STM32/FreeRTOS. Achieved 200W WPT using Fuzzy Logic Control.",
-
-    "exp_4_title": "Abrasion Tester — End-to-End Control System",
-    "exp_4_year": "2021 — 2023",
-    "exp_4_company": "Zenopix Technology, Konya, Turkey",
-    "exp_4_text": "Built full signal-processing pipeline (SPI/I2C), custom DC motor driver with PID, and a C# GUI for real-time machine control and data logging via UART.",
-
-    "exp_5_title": "Embedded Interface & UI Simulation",
-    "exp_5_year": "2021 — 2022",
-    "exp_5_company": "Zenopix Technology, Konya, Turkey",
-    "exp_5_text": "Developed JavaScript/CSS lighting simulation for product visualization. Launched four localized multilingual corporate websites with SEO optimization."
+    "exp_2_year": "2026 - Present",
+    "exp_2_company": "Zenopix Technology, Konya, Türkiye",
+    "exp_2_text": "Defining the architecture of an industrial BLDC motor driver: power stage, gate driver selection, protection logic, thermal design and firmware interfaces. Planning FOC and six-step control modes, the high-current PCB layout and the hardware validation plan.",
+    "exp_3_title": "Hologram Fan (POV display)",
+    "exp_3_year": "2024 - 2026",
+    "exp_3_company": "Zenopix Technology, Konya, Türkiye",
+    "exp_3_text": "Designed a 0.5 m high-density LED PCB for the persistence-of-vision display, including LED and driver IC selection. Implemented FOC and PID speed control of the BLDC motor to keep the rotation stable for image synchronization. Wrote STM32 firmware on FreeRTOS for task scheduling, safety monitoring, fault detection and recovery. Designed resonant wireless power transfer Tx/Rx circuits to power the rotating assembly. Applied fuzzy logic control to regulate the transferred power under changing operating conditions.",
+    "exp_4_title": "TEKNOFEST International Efficiency Challenge, Electromobile category",
+    "exp_4_year": "2024 - 2025",
+    "exp_4_company": "TEKNOFEST competition team",
+    "exp_4_text": "Team reached the finals in 2024 and 2025. Designed the motor driver for the 4.5 kW, 72 V BLDC traction motor. Designed a 3 kW power supply (220 V to 72 V AC transformer) for the induction-load inspection test. Supported the BMS work (CAN communication) and the SMPS-based charging unit.",
+    "exp_5_title": "Web and lighting simulation",
+    "exp_5_year": "2021 - 2022",
+    "exp_5_company": "Zenopix Technology, Konya, Türkiye",
+    "exp_5_text": "Built a JavaScript/CSS lighting simulation for customer product visualization. Launched four multilingual company websites on WordPress, including SEO work.",
+    "skill_1_title": "Embedded firmware",
+    "skill_2_title": "Interfaces",
+    "skill_3_title": "Power electronics and control",
+    "skill_4_title": "Hardware design",
+    "skill_5_title": "Software and tools"
   },
 
   "portfolio": {
@@ -137,41 +120,29 @@
     "filter_embedded": "Embedded Control",
     "filter_software": "PC Software",
     "select_category": "Select category",
-
     "proj_1_title": "UAV Wireless Charging Station",
     "proj_1_category": "Hardware & PCB",
-
     "proj_2_title": "Industrial BLDC Motor Driver",
     "proj_2_category": "Embedded Control",
-
-    "proj_3_title": "Hologram Fan — TUBITAK R&D",
+    "proj_3_title": "Hologram Fan (POV display)",
     "proj_3_category": "Embedded Control",
-
-    "proj_4_title": "Multi-IMU Sensor Fusion (M.S. Thesis)",
+    "proj_4_title": "Multi-IMU Sensor Fusion (M.Sc. Thesis)",
     "proj_4_category": "Embedded Control",
-
-    "proj_5_title": "Flight Controller PCB — ArduPilot/PX4",
+    "proj_5_title": "Flight Controller PCB (ArduPilot/PX4 study)",
     "proj_5_category": "Hardware & PCB",
-
-    "proj_6_title": "Electric Vehicle Motor Driver (4.5kW/72V)",
+    "proj_6_title": "EV Motor Driver (4.5 kW, 72 V)",
     "proj_6_category": "Hardware & PCB",
-
     "proj_7_title": "Laser Vibrometer PCB",
     "proj_7_category": "Hardware & PCB",
-
-    "proj_8_title": "Temperature Control — Medical Furnace",
+    "proj_8_title": "Temperature Control, Medical Furnace",
     "proj_8_category": "Hardware & PCB",
-
     "proj_9_title": "Abrasion Tester Control System",
     "proj_9_category": "Embedded Control",
-
-    "proj_10_title": "Hyperloop Data Transmission (STM32F7)",
+    "proj_10_title": "Hyperloop Data Link (STM32F7)",
     "proj_10_category": "Embedded Control",
-
-    "proj_11_title": "POSYAK Assistive Wearable Device",
+    "proj_11_title": "POSYAK Assistive Wearable",
     "proj_11_category": "Embedded Control",
-
-    "proj_12_title": "Web & Lighting Simulation",
+    "proj_12_title": "Web and Lighting Simulation",
     "proj_12_category": "PC Software"
   },
 
